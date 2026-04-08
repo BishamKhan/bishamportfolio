@@ -110,7 +110,7 @@ export default function Skills() {
           color: "var(--text)", marginBottom: "0.8rem",
         }}>My Tech Stack</h2>
         <p style={{ color: "var(--muted)", maxWidth: "520px", lineHeight: 1.8 }}>
-          A full-spectrum stack refined across 3+ years of production development in web, mobile, data, and management.
+          A full-spectrum stack refined across 5+ years of production development in web, mobile, data, and management.
         </p>
       </div>
 
