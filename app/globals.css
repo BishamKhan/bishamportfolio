@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&family=Bungee&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  --bg: #050c0e;
+  --bg2: #0a1419;
+  --bg3: #0f1e24;
+  --teal: #00d4b4;
+  --teal2: #00ffdd;
+  --pink: #ff3ea5;
+  --yellow: #ffd166;
+  --text: #e8f4f1;
+  --muted: #6b8e8a;
+  --border: rgba(0, 212, 180, 0.15);
+  --card: rgba(0, 212, 180, 0.04);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 3px; }
+::selection { background: rgba(0,212,180,0.3); color: #fff; }
