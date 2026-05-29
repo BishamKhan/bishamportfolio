@@ -39,7 +39,7 @@ const projects = [
     desc: "A full-stack multi-vendor marketplace built with Next.js 15 and TypeScript. Responsive product grids, vendor dashboards, cart, Stripe checkout, and real-time inventory management.",
     stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "shadcn/ui", "MongoDB"],
     color: "#a78bfa",
-    github: "https://market-hub-frontend-ten.vercel.app/",
+    github: "https://app-market-hub.netlify.app/",
     metrics: ["Multi-vendor", "Stripe checkout", "Real-time inventory"],
   },
   {
